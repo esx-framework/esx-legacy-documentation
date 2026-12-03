@@ -1,3 +1,24 @@
+import React from "react";
+
+export const SidebarAd = () => {
+  return (
+    <a
+      href="https://novonode.com/games/fivem/?utm_source=docs&utm_medium=partner&utm_campaign=esx&utm_content=right-sidebar-banner"
+      target="_blank"
+      rel="noopener noreferrer sponsored"
+      className="novonode-toc-banner"
+      aria-label="Get your FiveM server from NovoNode"
+    >
+      <img
+        src="/ads/novonode-banner.png"
+        alt="FiveM hosting built for ESX - NovoNode"
+        className="novonode-toc-banner-image"
+      />
+    </a>
+  );
+};
+
+/*
 import React from 'react';
 
 export const SidebarAd = () => {
@@ -63,3 +84,4 @@ export const SidebarAd = () => {
     </div>
   );
 };
+*/

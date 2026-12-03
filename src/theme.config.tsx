@@ -28,13 +28,12 @@ const config: DocsThemeConfig = {
   toc: {
     title: Toc,
     backToTop: false,
-    extraContent: ScrollToTop,
-    // extraContent: () => (
-    //   <>
-    //     <ScrollToTop />
-    //     <TocWithAd />
-    //   </>
-    // ),
+    extraContent: () => (
+      <>
+        <ScrollToTop />
+        <TocWithAd />
+      </>
+    ),
   },
   feedback: {
     content: FeedbackLink,
