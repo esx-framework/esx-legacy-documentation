@@ -848,3 +848,24 @@ html.light .esx-footer {
     padding-bottom: 2rem;
   }
 }
+
+/* Mobile: hide desktop navigation */
+@media (max-width: 767.98px) {
+  .nextra-sidebar-container .nextra-menu-desktop {
+    display: none !important;
+  }
+}
+
+/* Desktop: hide mobile navigation */
+@media (min-width: 768px) {
+  .nextra-sidebar-container .nextra-menu-mobile {
+    display: none !important;
+  }
+
+  /* Prevent the mobile overlay from covering desktop */
+  div[class~="_fixed"][class~="_inset-0"]:has(
+    + .nextra-sidebar-container
+  ) {
+    display: none !important;
+  }
+}
